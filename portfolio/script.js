@@ -1,0 +1,1 @@
+let boasVindas = alert("Sejam Bem vindos(a) ao meu portfólio, obrigada pela visita!");

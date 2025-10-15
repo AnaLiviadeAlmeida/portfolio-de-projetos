@@ -1,0 +1,38 @@
+:root{
+--cor-principal:#b7d3b9;
+--cor-secundária:#5A9E6B;
+--cor-destaque:#164223;
+--cor-footer:#284260;
+--cor-card:#8dcc9d;
+--cor-link: #da0dad;
+}
+body{
+    background-color: var(--cor-principal);
+    font-family:Verdana, Tahoma, sans-serif;
+}
+.body,div, p{
+    color:var(--cor-destaque);
+}
+
+p{
+color:var(--cor-destaque)
+}
+
+h1, h2, h3 {
+    color:var(--cor-destaque);
+    font-weight: 700;
+}
+
+.btn-link{
+color:var(--cor-link);
+font-weight: 700;
+}
+
+
+a{
+    color:var(--cor-footer);
+}
+
+a:hover{
+    color:var(--cor-secundária);
+}
